@@ -1,6 +1,16 @@
 {
   "2026": [
     {
+      "title": "What I Got Wrong Shipping an MCP Server for Live Infrastructure",
+      "subtitle": "At the first-ever WeAreDevelopers India in Bengaluru - sharing what survived and what didn’t when shipping an MCP server that runs chaos experiments against live infrastructure.",
+      "image": "/static/talks/talk-20-wearedevelopers-india.jpg",
+      "post": "https://www.linkedin.com/posts/pritesh-kiri_what-an-experience-at-the-first-ever-edition-ugcPost-7532301373405577216-jAHk/",
+      "blog": "",
+      "video": "",
+      "year": 2026,
+      "featured": true
+    },
+    {
       "title": "LitmusChaos 2026: What’s New & What’s Next",
       "subtitle": "At KubeCon + CloudNativeCon North America 2026 in Salt Lake City - my first talk in the United States and my first time speaking at KubeCon, a project lightning talk on what’s new in LitmusChaos and what’s next.",
       "image": "/static/talks/talk-18-kubecon-na.jpg",
