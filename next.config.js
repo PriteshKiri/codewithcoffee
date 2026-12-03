@@ -25,6 +25,12 @@ const nextConfig = {
         port: '',
         pathname: '/**',
       },
+      {
+        protocol: 'https',
+        hostname: 'customer-goifxnzhrq3d0d54.cloudflarestream.com',
+        port: '',
+        pathname: '/**',
+      },
     ],
   },
 }

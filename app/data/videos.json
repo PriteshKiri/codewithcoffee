@@ -1,6 +1,22 @@
 {
   "2026": [
     {
+      "title": "What I Got Wrong Shipping an MCP Server for Live Infrastructure",
+      "subtitle": "At WeAreDevelopers Conference India 2026 in Bengaluru — what went wrong shipping an MCP server for live infrastructure, and the guardrails that keep agents from guessing their way into destructive calls.",
+      "image": "https://customer-goifxnzhrq3d0d54.cloudflarestream.com/03cc362c1b2bc5b66ce8cd1ca0dfe33b/thumbnails/thumbnail.jpg?time=30000ms",
+      "link": "https://www.wearedevelopers.com/videos/100713-what-i-got-wrong-shipping-an-mcp-server-for-live-infrastructure",
+      "year": 2026,
+      "org": "Talks"
+    },
+    {
+      "title": "Humans in the Loop: Storytelling in Tech | WeAreDevelopers LIVE",
+      "subtitle": "Guest on WeAreDevelopers LIVE ahead of WeAreDevelopers Conference India — why keeping humans in the loop matters more than ever.",
+      "image": "https://i.ytimg.com/vi/CyK2q2AwXXQ/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=CyK2q2AwXXQ",
+      "year": 2026,
+      "org": "Talks"
+    },
+    {
       "title": "AI Agents Fail Silently: Testing Agentic Systems with Chaos Engineering",
       "subtitle": "Resilience Testing Talks: how AI agents fail silently, and how chaos engineering helps you test agentic systems before production does.",
       "image": "https://i.ytimg.com/vi/Z8Q0F0NOpzs/hqdefault.jpg",
