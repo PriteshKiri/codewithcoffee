@@ -39,6 +39,83 @@ const partners: Partner[] = [
   { name: "Canonical", src: "/static/partner_img/logo-canonical.png", href: "https://canonical.com" },
 ];
 
+// Logos whose default artwork is too dark to read on the dark background.
+// The matching `*-dark.png` lifts only those dark pixels and leaves bright icons alone.
+const DARK_VARIANTS = new Set([
+  "AI-Collective.png",
+  "amadeus.png",
+  "ansr.png",
+  "logo-canonical.png",
+  "logo-cashfree.png",
+  "logo-castai.png",
+  "logo-coderabbit.png",
+  "logo-contentstack.png",
+  "logo-devrev.png",
+  "logo-elasticsearch.png",
+  "logo-flipkart.png",
+  "logo-geekyants.png",
+  "logo-harness.png",
+  "logo-hingehealth.png",
+  "logo-ibm.png",
+  "logo-imagekit.png",
+  "logo-kanini.png",
+  "logo-kong.png",
+  "logo-lambdatest.png",
+  "logo-mongodb.png",
+  "logo-paytm.png",
+  "logo-portkey.png",
+  "logo-qdrant.png",
+  "logo-razorpay.png",
+  "logo-sensehq.png",
+  "logo-tooljet.png",
+  "logo-weaviate.png",
+  "logo-zopdev.png",
+]);
+
+const logoClass =
+  "h-full w-full object-contain opacity-70 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 select-none";
+
+function Logo({ name, src }: { name: string; src: string }) {
+  const file = src.slice(src.lastIndexOf("/") + 1);
+  if (!DARK_VARIANTS.has(file)) {
+    return (
+      <img
+        src={src}
+        alt={name}
+        loading="lazy"
+        draggable={false}
+        width={600}
+        height={400}
+        className={logoClass}
+      />
+    );
+  }
+
+  return (
+    <span className="relative block h-full w-full">
+      <img
+        src={src}
+        alt={name}
+        loading="lazy"
+        draggable={false}
+        width={600}
+        height={400}
+        className={`${logoClass} dark:hidden`}
+      />
+      <img
+        src={src.replace(/\.png$/, "-dark.png")}
+        alt=""
+        aria-hidden
+        loading="lazy"
+        draggable={false}
+        width={600}
+        height={400}
+        className={`${logoClass} hidden dark:block dark:opacity-100`}
+      />
+    </span>
+  );
+}
+
 const rowCount = 3;
 const perRow = Math.ceil(partners.length / rowCount);
 const rows: Partner[][] = Array.from({ length: rowCount }, (_, i) =>
@@ -75,15 +152,7 @@ function MarqueeRow({
               title={p.name}
               className="flex h-16 w-36 shrink-0 items-center justify-center"
             >
-              <img
-                src={p.src}
-                alt={p.name}
-                loading="lazy"
-                draggable={false}
-                width={600}
-                height={400}
-                className="h-full w-full object-contain opacity-70 grayscale transition duration-300 hover:opacity-100 hover:grayscale-0 select-none"
-              />
+              <Logo name={p.name} src={p.src} />
             </a>
           );
         })}
