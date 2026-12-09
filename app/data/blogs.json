@@ -1,6 +1,15 @@
 {
   "2026": [
     {
+      "title": "Give Your CI Pipeline an AI Brain: Build a PR Summarizer Agent",
+      "subtitle": "A custom Harness Worker Agent posted a pull request summary 48 seconds after the tests passed. How to build that PR summarizer, and reuse the same pattern for other pipeline agents.",
+      "image": "/static/blogs/harness-give-your-ci-pipeline-an-ai-brain.png",
+      "link": "https://www.harness.io/blog/give-your-ci-pipeline-an-ai-brain-build-a-pr-summarizer-agent",
+      "source": "Harness",
+      "year": 2026,
+      "date": "2026-12-08"
+    },
+    {
       "title": "Hosted My 26th ReactPlay Meetup. Six Meetups in the Last Six Months",
       "subtitle": "Looking back on six months of consistent community building: six ReactPlay meetups hosted, and a recap of the 26th Bengaluru meetup at ZopDev with talks on MCP, Voice AI, and more.",
       "image": "/static/events/26-rp-meetup.jpeg",

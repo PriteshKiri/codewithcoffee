@@ -1,6 +1,14 @@
 {
   "2026": [
     {
+      "title": "Add AI Agents to Your CI Pipeline with MCP",
+      "subtitle": "A Harness Software Delivery Agent walkthrough: build a custom PR summarizer, wire it to GitHub with MCP, and run it as a step in a CI pipeline so every pull request gets a summary comment.",
+      "image": "https://i.ytimg.com/vi/JiYqMDvjzU0/hqdefault.jpg",
+      "link": "https://www.youtube.com/watch?v=JiYqMDvjzU0",
+      "year": 2026,
+      "org": "Harness"
+    },
+    {
       "title": "What I Got Wrong Shipping an MCP Server for Live Infrastructure",
       "subtitle": "At WeAreDevelopers Conference India 2026 in Bengaluru — what went wrong shipping an MCP server for live infrastructure, and the guardrails that keep agents from guessing their way into destructive calls.",
       "image": "https://customer-goifxnzhrq3d0d54.cloudflarestream.com/03cc362c1b2bc5b66ce8cd1ca0dfe33b/thumbnails/thumbnail.jpg?time=30000ms",

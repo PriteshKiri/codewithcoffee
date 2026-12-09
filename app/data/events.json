@@ -1,6 +1,24 @@
 {
   "2026": [
     {
+      "title": "Celebrated AAIF's First Anniversary in Bengaluru",
+      "subtitle": "On 8th December, the AAIF Bengaluru chapter marked one year of the Agentic AI Foundation at a café — six five-minute lightning talks, open conversations, and cake, organized with Satyam Soni, Koti Vellanki, and Swastik Mukherjee.",
+      "image": "/static/events/aaif-1st-anniversary.jpg",
+      "post": "https://www.linkedin.com/posts/pritesh-kiri_yesterday-we-celebrated-the-first-anniversary-ugcPost-7536290554465275905-gbk0/",
+      "badge": "AAIF",
+      "category": "AAIF",
+      "year": 2026
+    },
+    {
+      "title": "Hosted 4th AAIF Bengaluru Meetup @Harness",
+      "subtitle": "On 5th December, 90+ developers joined the 4th Agentic AI Foundation Bengaluru meetup at the Harness office, in collaboration with AI Dev Circle and the Continuous Delivery Foundation. Harshita Kanal, Ashwin Kumar Uppala, Megha Kadur, and Animesh Pathak led the sessions.",
+      "image": "/static/events/4th-aaif-meetup.jpg",
+      "post": "https://www.linkedin.com/posts/pritesh-kiri_what-an-amazing-agentic-saturday-we-ugcPost-7534973777286459392-q-bN/",
+      "badge": "Harness",
+      "category": "AAIF",
+      "year": 2026
+    },
+    {
       "title": "Hosted 2nd AAIF Bengaluru Meetup @Paytm",
       "subtitle": "On 17th October, we hosted the second AAIF Community Bengaluru meetup at the Paytm office, co-hosted with Mrugesh M., with talks on voice agents, agent evaluation, and running agents you can trust in production.",
       "image": "/static/events/2nd-aaif-meetup.jpg",
